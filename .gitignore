@@ -1,0 +1,5 @@
+*.log
+*.txt
+_pycache/
+__pycache__
+*.pyc
